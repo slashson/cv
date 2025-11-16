@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+  <script src="script.js"></script>
+  <header>
+    <nav class="menu">
+      <a href="index.html" class="">Home</a>
+      <a href="resume.html" class="active">Resume</a>
+      <a href="contacts.html">Contacts</a>
+    </nav>
+    <!-- Language Dropdown -->
+    <div class="lang-dropdown" id="langDropdown">
+      <button class="lang-btn" onclick="toggleDropdown()">
+        <span>EN</span>
+        <span class="arrow">▼</span>
+      </button>
+      <div class="dropdown-menu">
+        <a href="resume.html" onclick="changeLanguage('EN')">
+          <span>English</span>
+        </a>
+        </a>
+        <a href="resume-ger.html" onclick="changeLanguage('DE')">
+          <span>Deutsch</span>
+        </a>
+        <a href="resume-rus.html" onclick="changeLanguage('RU')">
+          <span>Русский</span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <div class="pdf-container">
+    <div class="pad-div"></div>
+    <iframe src="cv-eng.pdf" width="100%" height="800px" class="pdf-resume"></iframe>
+  </div>
+</body>
+</html>
